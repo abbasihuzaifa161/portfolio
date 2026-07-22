@@ -331,6 +331,7 @@ textarea{
     max-width:560px;
 
 }
+
 /*==================================================
         HERO BUTTONS
 ==================================================*/
@@ -1229,4 +1230,12 @@ footer{
     background: #2ed60f;
     color: #111;
     transform: translateY(-3px);
+}
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+* {
+    box-sizing: border-box;
 }
